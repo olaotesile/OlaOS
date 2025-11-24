@@ -1,4 +1,3 @@
-import React from 'react';
 import type { AppConfig } from '../types';
 import { FileExplorer } from '../components/apps/FileExplorer';
 import { Terminal } from '../components/apps/Terminal';

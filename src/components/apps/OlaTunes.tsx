@@ -1,10 +1,10 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Play, Pause, SkipBack, SkipForward, Volume2, Heart, Repeat, Shuffle } from 'lucide-react';
 
 export const OlaTunes: React.FC = () => {
     const [isPlaying, setIsPlaying] = useState(false);
-    const [progress, setProgress] = useState(30);
-    const [volume, setVolume] = useState(80);
+    const [progress] = useState(30);
+    const [volume] = useState(80);
     const [isLiked, setIsLiked] = useState(false);
 
     // Mock song data

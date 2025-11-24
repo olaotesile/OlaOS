@@ -1,4 +1,3 @@
-import React from 'react';
 import { Desktop } from './components/os/Desktop';
 import { Taskbar } from './components/os/Taskbar';
 import { WindowManager } from './components/os/WindowManager';
